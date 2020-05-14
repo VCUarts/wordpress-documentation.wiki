@@ -1,1 +1,1 @@
-Welcome to the arts-wordpress-wiki wiki!
+Welcome to the arts-wordpress-wiki!
