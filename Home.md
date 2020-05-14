@@ -1,1 +1,1 @@
-Welcome to the arts-wordpress-wiki!
+Welcome to the VCUarts website documentation wiki!
