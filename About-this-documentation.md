@@ -1,1 +1,0 @@
-About page with purpose and updates
