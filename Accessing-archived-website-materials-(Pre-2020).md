@@ -10,7 +10,7 @@ The snapshot is available at: [https://dev.arts.vcu.edu/](https://dev.arts.vcu.e
 
 More information and links to download the VPN client are available at: [https://ts.vcu.edu/software-center/security/vpn/](https://ts.vcu.edu/software-center/security/vpn/)
 
-![screenshot of vcu vpn utility](https://raw.githubusercontent.com/VCUarts/wordpress-documentation/master/screenshot_vpn.png?token=ABGMWD3TLEHFXF5LABPBZ5S63KEOM)
+![screenshot of vcu vpn utility](https://github.com/VCUarts/wordpress-documentation/blob/master/images/screenshot_vpn.png?raw=true)
 
 2. The website is taken from a specific moment in time in spring 2020. Information is not to be considered up-to-date on this website. Additionally, image files, links to external sources may appear broken.
 
