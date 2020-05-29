@@ -1,1 +1,12 @@
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam sed laoreet ex, eu sollicitudin lorem. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Praesent bibendum id magna ut gravida. Sed maximus porta gravida. Donec non sollicitudin augue. 
+We have set up an intake form for topics related to the new website. This form allows us to track, monitor and prioritize issues that are reported by website users.
+
+Feel free to submit a ticket for:
+
+* Possible bugs
+* Requests for assistance
+* Questions
+* Feedback
+* Feature requests
+
+Someone from the web team will respond to your request as soon as they are able:
+[Submit a ticket](https://arts.vcu.edu/newwebsite)
