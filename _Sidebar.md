@@ -30,7 +30,7 @@ Main Navigation
 **Website access, roles and guidelines**
 * [Requesting an editor account and accessing the site](https://github.com/VCUarts/wordpress-documentation/wiki/Requesting-an-editor-account-and-accessing-the-site)
 * [URL structure](https://github.com/VCUarts/wordpress-documentation/wiki/URL-structure-and-guidelines)
-* [Website nagivation and sitemap structure](https://github.com/VCUarts/wordpress-documentation/wiki/Website-navigation-and-sitemap-structure)
+* [Website navigation and sitemap structure](https://github.com/VCUarts/wordpress-documentation/wiki/Website-navigation-and-sitemap-structure)
 * [Intro to WordPress/Gutenberg/Blocks](https://github.com/VCUarts/wordpress-documentation/wiki/Intro-to-WordPress,-Gutenberg-and-blocks)
 
 
