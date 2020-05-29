@@ -1,0 +1,1 @@
+Info about how URLs and sitemap is set up, managed by Comms office
