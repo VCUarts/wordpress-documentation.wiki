@@ -18,20 +18,12 @@ Main Navigation
 * [Categories and tags](https://github.com/VCUarts/wordpress-documentation/wiki/Categories-and-tags)
 
 
-**Web Resources**
-* [Design documentation](https://projects.invisionapp.com/dsm/if-dsm/vc-uarts)
-* [Branding guidelines](https://arts.vcu.edu/inside-vcuarts/faculty-and-staff/vcuarts-brand/)
-* [Editorial style guide](https://arts.vcu.edu/inside-vcuarts/faculty-and-staff/editorial-style-guide/)
-* [Social media](https://arts.vcu.edu/inside-vcuarts/faculty-and-staff/social-media-style-guide/)
-* [Mass emailing](https://github.com/VCUarts/wordpress-documentation/wiki/Mass-email-guidelines-and-resources)
-* [Other web resources](https://github.com/VCUarts/wordpress-documentation/wiki/Other-web-resources)
-
-
 **Website access, roles and guidelines**
 * [Requesting an editor account and accessing the site](https://github.com/VCUarts/wordpress-documentation/wiki/Requesting-an-editor-account-and-accessing-the-site)
 * [URL structure](https://github.com/VCUarts/wordpress-documentation/wiki/URL-structure-and-guidelines)
 * [Website navigation and sitemap structure](https://github.com/VCUarts/wordpress-documentation/wiki/Website-navigation-and-sitemap-structure)
 * [Intro to WordPress/Gutenberg/Blocks](https://github.com/VCUarts/wordpress-documentation/wiki/Intro-to-WordPress,-Gutenberg-and-blocks)
+* [Draft versus published content](https://github.com/VCUarts/wordpress-documentation/wiki/Drafts-versus-published-content)
 
 
 **Website tutorials and image specs by content type**
@@ -44,3 +36,12 @@ Main Navigation
 * [Degree](https://github.com/VCUarts/wordpress-documentation/wiki/Content-Type:-Degree)
 * [Media gallery](https://github.com/VCUarts/wordpress-documentation/wiki/Media-gallery)
 * [Web forms](https://github.com/VCUarts/wordpress-documentation/wiki/Web-forms)
+
+
+**Additional Web Resources**
+* [Design documentation](https://projects.invisionapp.com/dsm/if-dsm/vc-uarts)
+* [Branding guidelines](https://arts.vcu.edu/inside-vcuarts/faculty-and-staff/vcuarts-brand/)
+* [Editorial style guide](https://arts.vcu.edu/inside-vcuarts/faculty-and-staff/editorial-style-guide/)
+* [Social media](https://arts.vcu.edu/inside-vcuarts/faculty-and-staff/social-media-style-guide/)
+* [Mass emailing](https://github.com/VCUarts/wordpress-documentation/wiki/Mass-email-guidelines-and-resources)
+* [Other web resources](https://github.com/VCUarts/wordpress-documentation/wiki/Other-web-resources)
