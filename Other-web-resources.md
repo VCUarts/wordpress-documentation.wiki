@@ -1,1 +1,11 @@
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam sed laoreet ex, eu sollicitudin lorem. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Praesent bibendum id magna ut gravida. Sed maximus porta gravida. Donec non sollicitudin augue. 
+In addition to the resources listed on this Wiki, VCU offers several other resources for faculty, staff and students looking to have a web presence. Common resources are below but you may view the full catalog at: [https://catalog.ts.vcu.edu/](https://catalog.ts.vcu.edu/)
+
+*** Other publishing resources**
+* [blogs.vcu.edu](http://blogs.vcu.edu)
+* [Ram Pages](https://rampages.us/)
+* [VCU Wiki Spaces](https://wiki.vcu.edu/)
+* [Blackboard](https://ts.vcu.edu/askit/teaching-and-learning/blackboard-elearning/)
+* [Google Sites and Google Drive](https://collaborate.vcu.edu/apps/sites/)
+
+
+
