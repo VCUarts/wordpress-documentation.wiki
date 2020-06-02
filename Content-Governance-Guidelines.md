@@ -32,6 +32,6 @@ You must have the right to embed any videos used on the VCUarts website. When em
 All editors must ensure that content is in compliance with the VCU privacy policy and FERPA laws.
 
 **Additional resources**
-[VCU web content guidelines](https://webstandards.vcu.edu/requirements/content/)
-[VCU accessibility guidelines](https://webstandards.vcu.edu/requirements/accessibility/)
-[VCUarts brand guidelines](https://webstandards.vcu.edu/requirements/accessibility/)
+* [VCU web content guidelines](https://webstandards.vcu.edu/requirements/content/)
+* [VCU accessibility guidelines](https://webstandards.vcu.edu/requirements/accessibility/)
+* [VCUarts brand guidelines](https://webstandards.vcu.edu/requirements/accessibility/)
