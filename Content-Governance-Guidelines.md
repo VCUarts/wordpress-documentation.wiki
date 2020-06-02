@@ -10,6 +10,9 @@ Content must be regularly kept up-to-date.  Following VCU recommendations, conte
 
 If you are searching for specific photography, please contact the Communications Office for assistance. We may have images in our library that you are seeking.
 
+**Microsites/standalone websites**
+Generally speaking, with the launch of our new website we are trying to move away from hosting microsites or other standalone websites, though there are some exceptions to this rule. In most cases, we would advise hosting content on our main website but we are available to discuss your needs on a case-by-case basis.
+
 **Text on images / event posters on the website**
 
 In general, we discourage you from uploading images used in print posters. The text on the poster may become illegible on small screens (keep in mind, nearly 50% of all visitors on arts.vcu.edu are using a mobile phone). In addition, this practice isn’t compliant with VCU accessibility standards. If text must be on images, please keep it brief—no more than a few words or a short sentence. The words on your image must also be included in the image upload “alt” field in order to meet VCU accessibility standards.
