@@ -11,6 +11,7 @@ Content must be regularly kept up-to-date.  Following VCU recommendations, conte
 If you are searching for specific photography, please contact the Communications Office for assistance. We may have images in our library that you are seeking.
 
 **Microsites/standalone websites**
+
 Generally speaking, with the launch of our new website we are trying to move away from hosting microsites or other standalone websites, though there are some exceptions to this rule. In most cases, we would advise hosting content on our main website but we are available to discuss your needs on a case-by-case basis.
 
 **Text on images / event posters on the website**
