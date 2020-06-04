@@ -12,7 +12,7 @@ As Google Analytics is an extremely popular tool, there are many great free reso
 * [Google Analytics Certification](https://skillshop.exceedlms.com/student/catalog/list?category_ids=540-analytics-academy)
 * [Google Analytics training on Lynda.com](https://www.lynda.com/google-analytics-training-tutorials/411-0.html)
 
-Alternatively, the Web Team can also send website metrics upon request. Please submit ticket and include the following:
+Alternatively, the Web Team can also send website metrics upon request. Please submit a ticket and include the following:
 
 * The requested time period
 * The page or page(s) you want to measure
