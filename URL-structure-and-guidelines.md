@@ -28,9 +28,9 @@ arts.vcu.edu/**redirect**
 
 For example:
 
-* [arts.vcu.edu/news](arts.vcu.edu/news)
-* [arts.vcu.edu/apply](arts.vcu.edu/apply)
-* [arts.vcu.edu/fashion](arts.vcu.edu/fashion)
+* [arts.vcu.edu/news](http://arts.vcu.edu/news)
+* [arts.vcu.edu/apply](http://arts.vcu.edu/apply)
+* [arts.vcu.edu/fashion](http://arts.vcu.edu/fashion)
 
 **Subdomains on vcu.edu**
 
