@@ -10,8 +10,5 @@ Learn more about the new editor on WordPress.org:
 Access a demo live demo of Gutenberg on WordPress.org:
 [https://wordpress.org/gutenberg/](https://wordpress.org/gutenberg/)
 
-_Note: These links serve as an introduction to the fundamentals of how Gutenberg and blocks are used. The VCUarts website has many custom blocks and other UI customizations, so for specific instruction on how to use our site, please consult the “Website tutorials and image specs by content type” section of this Wiki._
+_Note: These links serve as an introduction to the fundamentals of how Gutenberg and blocks are used. The VCUarts website has many custom blocks and other UI customizations, so for specific instruction on how to use our site, please consult the **“Website tutorials and image specs by content type”** section of this Wiki._
 
-
-
-https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/new_editor.png
