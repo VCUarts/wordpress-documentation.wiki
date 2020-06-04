@@ -17,6 +17,7 @@ So the child/parent structure is as follows:
       * /freshman-applicants
 
 **URL Redirects**
+
 A URL redirect is a short URL that may redirect a user to the longer default URL of a page. Frequently these are used for marketing or print purposes since they are shorter and easier to remember. The web team can assist with setting these up as long as they do not conflict with any other URL redirect in use and if a default URL has been set up first. 
 
 Please remember that any URL we create must have a destination.
@@ -31,7 +32,7 @@ For example:
 * [arts.vcu.edu/apply](arts.vcu.edu/apply)
 * [arts.vcu.edu/fashion](arts.vcu.edu/fashion)
 
-**Subdomains on vcu.edu **
+**Subdomains on vcu.edu**
 
 vcu.edu subdomains are URL addresses that have a prefix before vcu.edu. arts.vcu.edu, is in fact a subdomain. Subdomains are managed by VCU Tech Services, not the VCUarts Web Team. 
 
