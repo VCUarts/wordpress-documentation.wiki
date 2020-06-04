@@ -12,9 +12,9 @@ The URL path represents the page’s place in the menu and designates the child/
 
 So the child/parent structure is as follows:
 * arts.vcu.edu
- * /admissions
-  * /how-to-apply
-   * /freshman-applicants
+  * /admissions
+    * /how-to-apply
+      * /freshman-applicants
 
 **URL Redirects**
 A URL redirect is a short URL that may redirect a user to the longer default URL of a page. Frequently these are used for marketing or print purposes since they are shorter and easier to remember. The web team can assist with setting these up as long as they do not conflict with any other URL redirect in use and if a default URL has been set up first. 
