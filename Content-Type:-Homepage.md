@@ -13,6 +13,7 @@ The homepage is exclusively managed by the Communications Office. Content that a
 ## Blocks in Detail
 
 **Home: Hero Space -- Carousel**
+
 ![homepage_carousel_icon](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/homepage_blocks/home_carousel_icon.png)
 
 ![homepage_carousel](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/homepage_blocks/home_carousel.png)
@@ -30,7 +31,7 @@ The homepage is exclusively managed by the Communications Office. Content that a
     * Link text (Keep brief, no more than a few words)
   * Assistive text
     * Text for screenreaders (i.e., “Read more about VCUarts rankings”)
-* Optional components
+* Optional components:
   * Use video
     * Video MP4
       * Limit length to 30 seconds max
@@ -72,21 +73,23 @@ The homepage is exclusively managed by the Communications Office. Content that a
     * URL should point to program finder 
 
 **Home: Featured Events**
+
 ![featured_events_icon](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/homepage_blocks/home_featured_events_icon.png)
 
 ![featured_events](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/homepage_blocks/home_featured_events.png)
 
 * Required on page: Yes
-* Required components
+* Required components:
   * Heading (keep very brief, should read “UPCOMING EVENTS”)
   * CTA
     * URL (to calendar)
     * Text (keep brief, should read “View more events”)
   * Note: Events are automatically populated in this feed based on how they are tagged when created. Please read the events/calendar guide for more information.
-  * Optional components
+  * Optional components:
     * Caption (keep brief, no more than a few words)
 
 **Home: Closing CTAs**
+
 ![closing_cta_icon](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/homepage_blocks/home_closing_ctas_icon.png)
 
 ![closing_cta](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/homepage_blocks/home_closing_ctas.png)
