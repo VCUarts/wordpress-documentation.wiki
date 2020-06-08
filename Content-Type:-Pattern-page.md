@@ -13,7 +13,7 @@ Finally, please note that while blocks let editors customize page layout, all of
 
 ## List of blocks available
 
-* Paragraph
+* [Paragraph](#paragraph)
 * Image
 * Heading
 * List
@@ -67,7 +67,7 @@ The featured image or the top hero image displayed on pages, is not established 
 
 ## Blocks in Detail
 
-**Paragraph**
+**<a name="paragraph"></a>Paragraph**
 
 ![paragraph block icon](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/paragraph_block_icon.png)
 
@@ -77,6 +77,7 @@ The featured image or the top hero image displayed on pages, is not established 
 ![paragraph block](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/paragraph-block.png)
 
 **Image**
+
 ![image block icon](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/image_block_icon.png)
 
 * Required components:
