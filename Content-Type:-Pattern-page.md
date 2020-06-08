@@ -87,7 +87,6 @@ The featured image or the top hero image displayed on pages, is not established 
 
 ***
 
-
 **<a name="image"></a>Image**
 
 ![image block icon](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/image_block_icon.png)
@@ -102,15 +101,19 @@ The featured image or the top hero image displayed on pages, is not established 
 
 ![image block](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/image_block.png)
 
+***
+
 **<a name="heading"></a>Heading**
 
 ![heading block icon](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/heading_block_icon.png)
 
 * Required components:
   * Text should be short, as this is used for headline purposes. You may also bold, italicize, and add hyperlinks to headings.
-* Notes: For SEO purposes, H2 should only be used once on the page. Search engines use headings to determine content hierarchy, so an h4 should be used as a sub-heading to h3, etc.
+* Notes: For SEO purposes, h2 should only be used once on the page. Search engines use headings to determine content hierarchy, so an h4 should be used as a sub-heading to h3, etc.
 
 ![heading block](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/heading_block.png)
+
+***
 
 **<a name="list"></a>List**
 
@@ -121,6 +124,8 @@ The featured image or the top hero image displayed on pages, is not established 
 * Notes: Consider using lists on pages to break up large chunks of content to make pages read more easily.
 
 ![list block](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/list_block.png)
+
+***
 
 **<a name="quote"></a>Quote**
 
@@ -134,13 +139,17 @@ The featured image or the top hero image displayed on pages, is not established 
 
 ![quote](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/quote_block.png)
 
+***
+
 **<a name="classic"></a>Classic**
 
 ![classic block icon](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/classic_block_icon.png)
 
-* Notes: The classic block is a moveable version of the classic WordPress editor. It is not commonly used.
+* Notes: The classic block is a block-level version of the classic WordPress editor. It is not commonly used.
 
 ![classic block](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/classic_block.png)
+
+***
 
 **<a name="table"></a>Table**
 
@@ -150,9 +159,11 @@ The featured image or the top hero image displayed on pages, is not established 
 
 ![table block](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/table_block.png)
 
+***
+
 **<a name="buttons"></a>Buttons**
 
-![buttons block icon](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/button_block_icon.png)
+![buttons block icon](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/buttons_block_icon.png)
 
 * Required components:
   * Short text
@@ -163,11 +174,15 @@ The featured image or the top hero image displayed on pages, is not established 
 
 ![button styles](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/button_styles.png)
 
+***
+
 **<a name="separator"></a>Separator**
 
 ![separator block icon](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/separator_block_icon.png)
 
 * Notes: The separator provides a small page break on the website, also considered a horizontal rule.
+
+***
 
 ![separator block](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/separator_block.png)
 
@@ -179,6 +194,8 @@ The featured image or the top hero image displayed on pages, is not established 
 
 ![form block](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/form_block.png)
 
+***
+
 **<a name="embed"></a>Embed**
 
 ![embed block icon](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/embed_block_icon.png)
@@ -186,6 +203,8 @@ The featured image or the top hero image displayed on pages, is not established 
 * Notes: This is a “catch-all” block that WordPress uses to embed content that is uncommon. It does not always work, depending on the embed source. We recommend contacting us if you need to use this block.
 
 ![embed block](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/embed_block.png)
+
+***
 
 **<a name="youtube"></a>YouTube**
 
@@ -195,6 +214,8 @@ The featured image or the top hero image displayed on pages, is not established 
 
 ![youtube block](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/youtube_block.png)
 
+***
+
 **<a name="soundcloud"></a>SoundCloud**
 
 ![soundcloud block icon](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/soundcloud_block_icon.png)
@@ -203,6 +224,9 @@ The featured image or the top hero image displayed on pages, is not established 
 
 ![soundcloud block](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/soundcloud_block.png)
 
+***
+
+
 **<a name="vimeo"></a>Vimeo**
 
 ![vimeo block icon](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/vimeo_block_icon.png)
@@ -210,6 +234,8 @@ The featured image or the top hero image displayed on pages, is not established 
 * Notes: This embeds a single Vimeo video. Videos must be public or unlisted. You may add a caption with this block.
 
 ![vimeo block](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/vimeo_block.png)
+
+***
 
 **<a name="accordion"></a>Accordion**
 
@@ -225,6 +251,8 @@ The featured image or the top hero image displayed on pages, is not established 
 
 ![accordion block](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/accordion_block.png)
 
+***
+
 **<a name="shorteventlist"></a>Short Event List**
 
 ![short event list icon](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/shorteventlist_block_icon.png)
@@ -233,9 +261,11 @@ The featured image or the top hero image displayed on pages, is not established 
   * Heading
   * Category (or) Organizer
   * CTA Label (This is text for the link that leads to the event type list on the calendar, often “More events”)
-* Notes: this is a feed of events from either a category or an organizer on the main events calendar. Events must be added separately into the calendar to display in this feed. Please see the “calendar and events” section for more information on how to add events to the calendar. This requires at least three future events to be displayed correctly.
+* Notes: this is a feed of events from either a category or an organizer on the main events calendar. Events must be added separately into the calendar to display in this feed. Please see the “[calendar and events](https://github.com/VCUarts/wordpress-documentation/wiki/Content-Type:-Events-(Calendar))” section for more information on how to add events to the calendar. This requires at least three future events to be displayed correctly.
 
-![shorteventlist block](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/shorteventlist_block.png)
+![shorteventlist block](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/shorteventlists_block.png)
+
+***
 
 **<a name="shortnewslist"></a>Short News List**
 
@@ -245,13 +275,15 @@ The featured image or the top hero image displayed on pages, is not established 
   * Heading
   * Category
   * CTA Label (This is text for the link that leads to the news category list on the website, often “Read more”)
-* Notes: this is a feed of the most recent news stories associated with a single category on the website. News stories are added as separate content types. Please see the “news” documentation for more information about how to add news stories to the website. This feed requires at least three future events to be displayed correctly.
+* Notes: this is a feed of the most recent news stories associated with a single category on the website. News stories are added as separate content types. Please see the “[news](https://github.com/VCUarts/wordpress-documentation/wiki/Content-Type:-News)” documentation for more information about how to add news stories to the website. This feed requires at least three future events to be displayed correctly.
 
 ![shortnewslist block](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/shortnewslist_block.png)
 
+***
+
 **<a name="imagecarousel"></a>Image Carousel**
 
-![image carousel block icon](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/imagecarousel_block_icon.png)
+![image carousel block icon](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/iamgecarousel_block_icon.png)
 
 * Required components:
   * Format: Format: .JPG, .GIF (no animation), .PNG
@@ -263,21 +295,25 @@ The featured image or the top hero image displayed on pages, is not established 
 
 ![image carousel block](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/imagecarousel_block.png)
 
+***
+
 **<a name="mediagallery"></a>Media Gallery**
 
 ![media gallery block icon](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/mediagallery_block_icon.png)
 
 * Required components:
   * Images
-    * Format: Format: .JPG, .GIF (no animation), .PNG
+    * Format: .JPG, .GIF (no animation), .PNG
     * Size: Any size can be displayed but we recommend landscape orientation images at a 16:9 aspect ratio
     * Image must include “alt text”
   * Video
     * This can support public and unlisted YouTube video embeds. Please note that you must enter the YouTube ID, and not the full address of the video.
-    * This requires a separately uploaded thumbnail image. An easy solution is to take a screenshot of a frame from the YouTube video.
+    * This requires a separately uploaded thumbnail image. An easy solution is to take a screenshot of a frame from your YouTube video.
 * Notes: you can display multiple videos or videos and images in this gallery. You must have four images or videos at a minimum for this to function correctly.
 
 ![media gallery block](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/mediagallery_block.png)
+
+***
 
 **<a name="columnscomponent"></a>Columns Component**
 
@@ -291,7 +327,7 @@ The featured image or the top hero image displayed on pages, is not established 
   * Required components:
     * Image
       * Format: Format: .JPG, .GIF (no animation), .PNG
-      * Size: 1072x708px
+      * Size: 1072 x 708 px
       * Alt text
     * Caption
     * Title
@@ -304,7 +340,7 @@ The featured image or the top hero image displayed on pages, is not established 
   * Required components:
     * Image
       * Format: Format: .JPG, .GIF (no animation), .PNG
-      * Size: 1072x708px
+      * Size: 1072 x 708 px
       * Alt text
     * Caption
     * Title
@@ -317,7 +353,7 @@ The featured image or the top hero image displayed on pages, is not established 
   * Required components:
     * Image
       * Format: Format: .JPG, .GIF (no animation), .PNG
-      * Size: 558x378px
+      * Size: 558 x 378 px
       * Alt text
     * Caption
     * Title
@@ -330,6 +366,8 @@ The featured image or the top hero image displayed on pages, is not established 
 
 ![columns component](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/columns_component_block.png)
 
+***
+
 **<a name="contactblock"></a>Contact Block**
 
 ![contact block icon](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/contactblock_block_icon.png)
@@ -338,20 +376,26 @@ The featured image or the top hero image displayed on pages, is not established 
 
 ![contact block](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/contactblock_block.png)
 
+***
+
 **<a name="instagramfeed"></a>Instagram Feed**
 
 ![instagram feed block icon](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/instagramfeed_block_icon.png)
 
-* Notes: Displays a feed from a public Instagram account. Simply put the account name in the “User Name” field. (I.e., “vcuarts”). Paste the full link to the account in the “link” field, (I.e., http:///www.instagram.com/vcuarts/”). We recommend “follow us” for the corresponding text.
+* Notes: Displays a feed from a public Instagram account. Simply put the account name in the “User Name” field. (I.e., “vcuarts”). Paste the full link to the account in the “link” field, (I.e., http:///www.instagram.com/vcuarts/”). We recommend “Follow Us” for the corresponding text.
 
 ![instagram feed](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/instagramfeed_block.png)
+
+***
 
 **<a name="twitterfeed"></a>Twitter Feed**
 
 ![twitter feed block icon](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/twitterfeed_block_icon.png)
 
-* Notes: Displays a feed from a public Twitter account. Simply put the account name in the “User Name” field. (I.e., “vcuarts”). Paste the full link to the account in the “link” field, (I.e., http:///www.twitter.com/vcuarts/”). We recommend “follow us” for the corresponding text.
+* Notes: Displays a feed from a public Twitter account. Simply put the account name in the “User Name” field. (I.e., “vcuarts”). Paste the full link to the account in the “link” field, (I.e., http:///www.twitter.com/vcuarts/”). We recommend “Follow Us” for the corresponding text.
 
 ![twitterfeed block](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/twitterfeed_block.png)
+
+***
 
 [Back to the top](#backtotop)
