@@ -24,6 +24,7 @@ Main Navigation
 * [Website navigation and sitemap structure](https://github.com/VCUarts/wordpress-documentation/wiki/Website-navigation-and-sitemap-structure)
 * [Intro to WordPress/Gutenberg/Blocks](https://github.com/VCUarts/wordpress-documentation/wiki/Intro-to-WordPress,-Gutenberg-and-blocks)
 * [Draft versus published content](https://github.com/VCUarts/wordpress-documentation/wiki/Drafts-versus-published-content)
+* [Global theme options (alerts, featured news and events, footer content, etc.)](https://github.com/VCUarts/wordpress-documentation/wiki/Global-Theme-Options)
 
 
 **Website tutorials and image specs by content type**
