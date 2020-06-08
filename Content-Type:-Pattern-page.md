@@ -11,31 +11,31 @@ Finally, please note that while blocks let editors customize page layout, all of
 [Watch a video demo (part 1)](https://www.youtube.com/watch?v=1mDJt5ejrTk)
 [Watch a video demo (part 2)](https://www.youtube.com/watch?v=7s-YU-5yZek&feature=youtu.be)
 
-## List of blocks available
+## **<a name="backtotop"></a>List of blocks available
 
 * [Paragraph](#paragraph)
-* Image
-* Heading
-* List
-* Quote
-* Classic
-* Table
-* Buttons
-* Separator
-* Form
-* Embed
-* YouTube
-* SoundCloud
-* Vimeo
-* Accordion
-* Short Event List
-* Short News List
-* Image Carousel
-* Columns Component
-* Contact Block
-* Instagram Feed
-* Twitter Feed
-* Media Gallery
+* [Image](#image)
+* [Heading](#heading)
+* [List](#list)
+* [Quote](#quote)
+* [Classic](#classic)
+* [Table](#table)
+* [Buttons](#buttons)
+* [Separator](#separator)
+* [Form](#form)
+* [Embed](#embed)
+* [YouTube](#youtube)
+* [SoundCloud](#soundcloud)
+* [Vimeo](#vimeo)
+* [Accordion](#accordion)
+* [Short Event List](#shorteventlist)
+* [Short News List](#shortnewslist)
+* [Image Carousel](#imagecarousel)
+* [Media Gallery](#mediagallery)
+* [Columns Component](#columnscomponent)
+* [Contact Block](#contactblock)
+* [Instagram Feed](#instagramfeed)
+* [Twitter Feed](#twitterfeed)
 
 ## Unused blocks (please ignore)
 
@@ -74,9 +74,9 @@ The featured image or the top hero image displayed on pages, is not established 
 * Required components: Text
 * Notes: This is a standard text block. You may change the alignment of text, bold, italicize and add hyperlinks to text. For quick access, WordPress gives the option to switch to a heading, quote or list block. If you encounter formatting issues when you copy and paste into WordPress, try cleaning the formatting of your content by first pasting it into a plaintext editor (such as TextEdit on Mac, or Notepad on PC). This shortcut wipes away any hidden formatting from your text.
 
-![paragraph block](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/paragraph-block.png)
+![paragraph block](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/paragraph_block.png)
 
-**Image**
+**<a name="image"></a>Image**
 
 ![image block icon](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/image_block_icon.png)
 
@@ -90,7 +90,7 @@ The featured image or the top hero image displayed on pages, is not established 
 
 ![image block](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/image_block.png)
 
-**Heading**
+**<a name="heading"></a>Heading**
 
 ![heading block icon](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/heading_block_icon.png)
 
@@ -100,126 +100,246 @@ The featured image or the top hero image displayed on pages, is not established 
 
 ![heading block](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/heading_block.png)
 
-**List**
+**<a name="list"></a>List**
 
-Required components:
-Text elements can be bolded, italicized, or hyperlinked.
-Lists can be ordered or unordered.
-Notes: Consider using lists on pages to break up large chunks of content to make pages read more easily.
-Quote
-Required components:
-Text elements can be bolded, italicized, or hyperlinked.
-Optional components:
-Citation
-Notes: quote marks generated automatically when published.
-Classic
-Notes: The classic block is a moveable version of the classic WordPress editor. It is not commonly used.
-Table
-Notes: tables should never be used for website navigation or any other use that isn’t to display tabular data. At this time we are unable to import table content into the website from another file, such as a .xls or .csv file.
-Buttons
-Required components:
-Short text
-Hyperlink (can be to an internal page or external page)
-Notes: Buttons can be displayed in-line or on top of each other. The button has two styles (fill) or (outline). Fill is the primary button style and should be used for “call-to-action” links that are the most important. Outline should be used for secondary “call-to-action” links. Please also note that while WordPress provides options for customizing colors in the back-end, these choices do not have an effect when published due to our custom website styles. It is best to ignore these options.
+![list block icon](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/list_block_icon.png)
 
-Separator
-Notes: The separator provides a small page break on the website, also considered a horizontal rule.
-Form
-Notes: the form block embeds a form on a webpage that has been created separately. Due to security and privacy considerations, the Web Team manages the creation of all forms on the website. Please contact us if you would like assistance with a form.
-Embed
-Notes: This is a “catch-all” block that WordPress uses to embed content that is uncommon. It does not always work, depending on the embed source. We recommend contacting us if you need to use this block.
-YouTube
-Notes: This embeds a single YouTube video. Videos must be public or unlisted. You may add a caption with this block.
-SoundCloud
-Notes: This is used for a SoundCloud embed.
-Vimeo
-Notes: This embeds a single Vimeo video. Videos must be public or unlisted. You may add a caption with this block.
-Accordion
-Required components:
-Individual accordion choice title text
-Individual accordion choice body text
-Optional components:
-Main title text
-Body text
-Notes: You can add multiple accordion sections. This is used frequently on the website for Q&A content -- featuring the question as the title and the answer as the body. If you would like to break up rows of accordions with headings, please create a new accordion block.
-Short Event List
-Required components:
-Heading
-Category (or) Organizer
-CTA Label (This is text for the link that leads to the event type list on the calendar, often “More events”)
-Notes: this is a feed of events from either a category or an organizer on the main events calendar. Events must be added separately into the calendar to display in this feed. Please see the “calendar and events” section for more information on how to add events to the calendar. This requires at least three future events to be displayed correctly.
-Short News List
-Required components:
-Heading
-Category
-CTA Label (This is text for the link that leads to the news category list on the website, often “Read more”)
-Notes: this is a feed of the most recent news stories associated with a single category on the website. News stories are added as separate content types. Please see the “news” documentation for more information about how to add news stories to the website. This feed requires at least three future events to be displayed correctly.
-Image Carousel
-Required components:
-Format: Format: .JPG, .GIF (no animation), .PNG
-Size: Any size can be displayed but we recommend landscape orientation images at a 16:9 aspect ratio
-Image must include “alt text”
-Optional components:
-Caption
-Notes: This can be used to display a carousel of images. This requires at least two images to function properly but we recommend having at least 3-5.
-Media Gallery
-Required components:
-Images
-Format: Format: .JPG, .GIF (no animation), .PNG
-Size: Any size can be displayed but we recommend landscape orientation images at a 16:9 aspect ratio
-Image must include “alt text”
-Video
-This can support public and unlisted YouTube video embeds. Please note that you must enter the YouTube ID, and not the full address of the video.
-This requires a separately uploaded thumbnail image. An easy solution is to take a screenshot of a frame from the YouTube video.
-Notes: you can display multiple videos or videos and images in this gallery. You must have four images or videos at a minimum for this to function correctly.
+* Text elements can be bolded, italicized, or hyperlinked.
+* Lists can be ordered or unordered.
+* Notes: Consider using lists on pages to break up large chunks of content to make pages read more easily.
 
-Columns Component
+![list block](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/list_block.png)
 
-Optional components:
-Section heading text (be brief, no more than a few words)
-Introduction text (be brief, no more than one or two sentences)
+**<a name="quote"></a>Quote**
 
+![quote block icon](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/quote_block_icon.png)
 
-Two columns content
-Required components:
-Image
-Format: Format: .JPG, .GIF (no animation), .PNG
-Size: 1072x708px
-Alt text
-Caption
-Title
-Optional components:
-Hyperlinked title
+* Required components:
+  * Text elements can be bolded, italicized, or hyperlinked.
+* Optional components:
+  * Citation
+  * Notes: quote marks generated automatically when published.
 
-Three columns content
-Required components:
-Image
-Format: Format: .JPG, .GIF (no animation), .PNG
-Size: 1072x708px
-Alt text
-Caption
-Title
-Optional components:
-Hyperlinked title
+![quote](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/quote_block.png)
 
-Vertical columns content
-Required components:
-Image
-Format: Format: .JPG, .GIF (no animation), .PNG
-Size: 558x378px
-Alt text
-Caption
-Title
-Optional components:
-Hyperlinked title
-Notes: The “columns component” is one of the most dynamic on the website and the way it is displayed varies depending on which “columns type” is selected. Please note that the “columns component” block is a separate block from the default “columns” block, which is not styled for the website and should not be used.
-Contact Block
+**<a name="classic"></a>Classic**
 
-Notes: This block can display contact information and social media links. We recommend using a “Contact Us” heading and including an email address at the minimum. Most social media platforms are included in this block -- simply type the URL for the social media account in the block editor to make the icon appear. For example, for Instagram, type in “http://www.instagram.com/vcuarts/
+![classic block icon](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/classic_block_icon.png)
 
-Instagram Feed
-Notes: Displays a feed from a public Instagram account. Simply put the account name in the “User Name” field. (I.e., “vcuarts”). Paste the full link to the account in the “link” field, (I.e., http:///www.instagram.com/vcuarts/”). We recommend “follow us” for the corresponding text.
+* Notes: The classic block is a moveable version of the classic WordPress editor. It is not commonly used.
 
-Twitter Feed
+![classic block](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/classic_block.png)
 
-Notes: Displays a feed from a public Twitter account. Simply put the account name in the “User Name” field. (I.e., “vcuarts”). Paste the full link to the account in the “link” field, (I.e., http:///www.twitter.com/vcuarts/”). We recommend “follow us” for the corresponding text.
+**<a name="table"></a>Table**
+
+![table block icon](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/table_block_icon.png)
+
+* Notes: tables should never be used for website navigation or any other use that isn’t to display tabular data. At this time we are unable to import table content into the website from another file, such as a .xls or .csv file.
+
+![table block](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/table_block.png)
+
+**<a name="buttons"></a>Buttons**
+
+![buttons block icon](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/button_block_icon.png)
+
+* Required components:
+  * Short text
+  * Hyperlink (can be to an internal page or external page)
+* Notes: Buttons can be displayed in-line or on top of each other. The button has two styles (fill) or (outline). Fill is the primary button style and should be used for “call-to-action” links that are the most important. Outline should be used for secondary “call-to-action” links. Please also note that while WordPress provides options for customizing colors in the back-end, these choices do not have an effect when published due to our custom website styles. It is best to ignore these options.
+
+![button block](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/button_block.png)
+
+![button styles](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/button_styles.png)
+
+**<a name="separator"></a>Separator**
+
+![separator block icon](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/separator_block_icon.png)
+
+* Notes: The separator provides a small page break on the website, also considered a horizontal rule.
+
+![separator block](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/separator_block.png)
+
+**<a name="form"></a>Form**
+
+![form block icon](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/form_block_icon.png)
+
+* Notes: the form block embeds a form on a webpage that has been created separately. Due to security and privacy considerations, the Web Team manages the creation of all forms on the website. Please contact us if you would like assistance with a form.
+
+![form block](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/form_block.png)
+
+**<a name="embed"></a>Embed**
+
+![embed block icon](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/embed_block_icon.png)
+
+* Notes: This is a “catch-all” block that WordPress uses to embed content that is uncommon. It does not always work, depending on the embed source. We recommend contacting us if you need to use this block.
+
+![embed block](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/embed_block.png)
+
+**<a name="youtube"></a>YouTube**
+
+![youtube block icon](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/youtube_block_icon.png)
+
+* Notes: This embeds a single YouTube video. Videos must be public or unlisted. You may add a caption with this block.
+
+![youtube block](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/youtube_block.png)
+
+**<a name="soundcloud"></a>SoundCloud**
+
+![soundcloud block icon](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/soundcloud_block_icon.png)
+
+* Notes: This is used for a SoundCloud embed.
+
+![soundcloud block](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/soundcloud_block.png)
+
+**<a name="vimeo"></a>Vimeo**
+
+![vimeo block icon](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/vimeo_block_icon.png)
+
+* Notes: This embeds a single Vimeo video. Videos must be public or unlisted. You may add a caption with this block.
+
+![vimeo block](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/vimeo_block.png)
+
+**<a name="accordion"></a>Accordion**
+
+![accordion block icon](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/accordion_block_icon.png)
+
+* Required components:
+  * Individual accordion choice title text
+  * Individual accordion choice body text
+* Optional components:
+  * Main title text
+  * Body text
+* Notes: You can add multiple accordion sections. This is used frequently on the website for Q&A content -- featuring the question as the title and the answer as the body. If you would like to break up rows of accordions with headings, please create a new accordion block.
+
+![accordion block](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/accordion_block.png)
+
+**<a name="shorteventlist"></a>Short Event List**
+
+![short event list icon](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/shorteventlist_block_icon.png)
+
+* Required components:
+  * Heading
+  * Category (or) Organizer
+  * CTA Label (This is text for the link that leads to the event type list on the calendar, often “More events”)
+* Notes: this is a feed of events from either a category or an organizer on the main events calendar. Events must be added separately into the calendar to display in this feed. Please see the “calendar and events” section for more information on how to add events to the calendar. This requires at least three future events to be displayed correctly.
+
+![shorteventlist block](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/shorteventlist_block.png)
+
+**<a name="shortnewslist"></a>Short News List**
+
+![shortnewslist block icon](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/shortnewslist_block_icon.png)
+
+* Required components:
+  * Heading
+  * Category
+  * CTA Label (This is text for the link that leads to the news category list on the website, often “Read more”)
+* Notes: this is a feed of the most recent news stories associated with a single category on the website. News stories are added as separate content types. Please see the “news” documentation for more information about how to add news stories to the website. This feed requires at least three future events to be displayed correctly.
+
+![shortnewslist block](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/shortnewslist_block.png)
+
+**<a name="imagecarousel"></a>Image Carousel**
+
+![image carousel block icon](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/imagecarousel_block_icon.png)
+
+* Required components:
+  * Format: Format: .JPG, .GIF (no animation), .PNG
+  * Size: Any size can be displayed but we recommend landscape orientation images at a 16:9 aspect ratio
+  * Image must include “alt text”
+* Optional components:
+  * Caption
+* Notes: This can be used to display a carousel of images. This requires at least two images to function properly but we recommend having at least 3-5.
+
+![image carousel block](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/imagecarousel_block.png)
+
+**<a name="mediagallery"></a>Media Gallery**
+
+![media gallery block icon](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/mediagallery_block_icon.png)
+
+* Required components:
+  * Images
+    * Format: Format: .JPG, .GIF (no animation), .PNG
+    * Size: Any size can be displayed but we recommend landscape orientation images at a 16:9 aspect ratio
+    * Image must include “alt text”
+  * Video
+    * This can support public and unlisted YouTube video embeds. Please note that you must enter the YouTube ID, and not the full address of the video.
+    * This requires a separately uploaded thumbnail image. An easy solution is to take a screenshot of a frame from the YouTube video.
+* Notes: you can display multiple videos or videos and images in this gallery. You must have four images or videos at a minimum for this to function correctly.
+
+![media gallery block](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/mediagallery_block.png)
+
+**<a name="columnscomponent"></a>Columns Component**
+
+![columns component block icon](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/columnscomponent_block_icon.png)
+
+* Optional components:
+  * Section heading text (be brief, no more than a few words)
+  * Introduction text (be brief, no more than one or two sentences)
+
+* Two columns content
+  * Required components:
+    * Image
+      * Format: Format: .JPG, .GIF (no animation), .PNG
+      * Size: 1072x708px
+      * Alt text
+    * Caption
+    * Title
+  * Optional components:
+    * Hyperlinked title
+
+![two column example](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/two_column.png)
+
+* Three columns content
+  * Required components:
+    * Image
+      * Format: Format: .JPG, .GIF (no animation), .PNG
+      * Size: 1072x708px
+      * Alt text
+    * Caption
+    * Title
+  * Optional components:
+    * Hyperlinked title
+
+    ![three column example](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/three_column_horizontal.png)
+
+* Vertical columns content
+  * Required components:
+    * Image
+      * Format: Format: .JPG, .GIF (no animation), .PNG
+      * Size: 558x378px
+      * Alt text
+    * Caption
+    * Title
+  * Optional components:
+    * Hyperlinked title
+
+![vertical column example](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/vertical_column.png)
+
+* Notes: The “columns component” is one of the most dynamic on the website and the way it is displayed varies depending on which “columns type” is selected. Please note that the “columns component” block is a separate block from the default “columns” block, which is not styled for the website and should not be used.
+
+![columns component](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/columns_component_block.png)
+
+**<a name="contactblock"></a>Contact Block**
+
+![contact block icon](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/contactblock_block_icon.png)
+
+* Notes: This block can display contact information and social media links. We recommend using a “Contact Us” heading and including an email address at the minimum. Most social media platforms are included in this block -- simply type the URL for the social media account in the block editor to make the icon appear. For example, for Instagram, type in “http://www.instagram.com/vcuarts/"
+
+![contact block](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/contactblock_block.png)
+
+**<a name="instagramfeed"></a>Instagram Feed**
+
+![instagram feed block icon](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/instagramfeed_block_icon.png)
+
+* Notes: Displays a feed from a public Instagram account. Simply put the account name in the “User Name” field. (I.e., “vcuarts”). Paste the full link to the account in the “link” field, (I.e., http:///www.instagram.com/vcuarts/”). We recommend “follow us” for the corresponding text.
+
+![instagram feed](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/instagramfeed_block.png)
+
+**<a name="twitterfeed"></a>Twitter Feed**
+
+![twitter feed block icon](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/twitterfeed_block_icon.png)
+
+* Notes: Displays a feed from a public Twitter account. Simply put the account name in the “User Name” field. (I.e., “vcuarts”). Paste the full link to the account in the “link” field, (I.e., http:///www.twitter.com/vcuarts/”). We recommend “follow us” for the corresponding text.
+
+![twitterfeed block](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/twitterfeed_block.png)
+
+[Back to the top](#backtotop)
