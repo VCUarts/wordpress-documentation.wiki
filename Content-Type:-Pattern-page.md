@@ -1,17 +1,24 @@
 # About the Pattern Page
 
-The pattern page is the most common and versatile content type on the website. It is used for most content that you see on the site though it can sometimes be confused for a “Department” or a “Degree” content type as there are a number of shared blocks for those content types.
+The pattern page is the most common and versatile content type on the website. It is used for most content that you see on the site, though there a number of shared blocks used for the "Department" and "Degree" content types. 
 
-There are a few nuances to keep in mind when using the Pattern Page. The first is that setting them as child pages to “Department” or “Degree” content types must be done manually using a WordPress plugin. This is a cumbersome process and is managed by the Communications Office. After creating any new pages, please alert the Communications Office so we can properly add them into the menu and set up the correct URL structure. See our guides on URL structure and the menu navigation for more information. Another nuance is that there are several available blocks to editors that have not been styled as part of the new website redesign. Those blocks should not be used.
+There are a few nuances to keep in mind when using the Pattern Page. 
 
-Finally, please note that while blocks let editors customize page layout, all of the styles associated with these blocks are hard-coded. This means that changing default sizes, font colors, borders, margins, etc for any block would globally affect the website and cannot be accomplished easily. Feel free to reach out to the Web Team if you have any questions or feedback regarding blocks.
+The first is that setting them as child pages to “Department” or “Degree” content types must be done manually using a WordPress plugin. This is a cumbersome process and is managed by the Communications Office. After creating any new pages, please alert the Communications Office so we can properly add them into the menu and set up the correct URL structure. See our guides on [URL structure](https://github.com/VCUarts/wordpress-documentation/wiki/URL-structure-and-guidelines) and [menu/navigation](https://github.com/VCUarts/wordpress-documentation/wiki/Website-navigation-and-sitemap-structure) for more information. 
+
+Another nuance is that there are several available blocks to editors that have not been styled as part of the new website redesign. Those blocks should not be used.
+
+Finally, please note that while blocks let editors customize page layout, all of the styles associated with these blocks are hard-coded. This means that changing default sizes, font colors, borders, margins, etc. for any block would globally affect the website and cannot be accomplished easily. 
+
+Feel free to reach out to the Web Team if you have any questions or feedback regarding blocks.
 
 **Video Tutorials**
 
-[Watch a video demo (part 1)](https://www.youtube.com/watch?v=1mDJt5ejrTk)
-[Watch a video demo (part 2)](https://www.youtube.com/watch?v=7s-YU-5yZek&feature=youtu.be)
+[Watch a video demo of Pattern Pages (part 1)](https://www.youtube.com/watch?v=1mDJt5ejrTk)
 
-## **<a name="backtotop"></a>List of blocks available
+[Watch a video demo of Pattern Pages (part 2)](https://www.youtube.com/watch?v=7s-YU-5yZek&feature=youtu.be)
+
+## <a name="backtotop"></a>List of blocks available
 
 * [Paragraph](#paragraph)
 * [Image](#image)
@@ -49,7 +56,7 @@ Note: These blocks are WordPress default and have not been fully styled for our 
 
 ## Home Components
 
-Note: While these blocks are technically available on Pattern Pages, they should only be used on the “Homepage” content type. There are alternative blocks that accomplish every function that these do, such as the “media gallery” or “image carousel” block which can be used instead of the “Home: Hero Space -- Carousel” block.
+Note: While these blocks are technically available on Pattern Pages, they should only be used on the “Homepage” content type. There are alternative blocks that accomplish every function that these do, such as the “media gallery” or “image carousel” block which can be used instead of the “Home: Hero Space -- Carousel” block to display images in a gallery format.
 
 * Home: Hero Space -- Carousel
 * Home: Program CTA
@@ -60,9 +67,11 @@ Note: While these blocks are technically available on Pattern Pages, they should
 
 The featured image or the top hero image displayed on pages, is not established using a block. This can be uploaded on the “featured image” option on the right-hand side of the content editor.
 
+![featured image](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/featured_image.png)
+
 * Required components:
   * Format: Format: .JPG, .GIF (including animation), .PNG
-  * Size: 1840 x 998px
+  * Size: 1840 x 998 px
   * Image must include “alt text”
 
 ## Blocks in Detail
@@ -75,6 +84,9 @@ The featured image or the top hero image displayed on pages, is not established 
 * Notes: This is a standard text block. You may change the alignment of text, bold, italicize and add hyperlinks to text. For quick access, WordPress gives the option to switch to a heading, quote or list block. If you encounter formatting issues when you copy and paste into WordPress, try cleaning the formatting of your content by first pasting it into a plaintext editor (such as TextEdit on Mac, or Notepad on PC). This shortcut wipes away any hidden formatting from your text.
 
 ![paragraph block](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/paragraph_block.png)
+
+***
+
 
 **<a name="image"></a>Image**
 
