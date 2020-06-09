@@ -6,6 +6,8 @@ Or by clicking the “Theme options” ribbon in the back end of WordPress.
 
 ![theme options](https://raw.githubusercontent.com/VCUarts/wordpress-documentation/master/images/other/theme_options.png?token=ABGMWD3AWRVJ3QWCS45FC7S65EM7S)
 
+[Watch a short video tutorial on global theme options](https://www.youtube.com/watch?v=a0JE3SjHDS0&feature=youtu.be)
+
 _Note: these are all managed by the Web Team / Communications Office. Please contact Chris Jones, associate director of web content + strategy with any questions regarding global theme options._
 
 ## Theme Options Tabs
