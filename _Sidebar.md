@@ -37,7 +37,7 @@ Main Navigation
 * [Degree](https://github.com/VCUarts/wordpress-documentation/wiki/Content-Type:-Degree)
 * [Media gallery](https://github.com/VCUarts/wordpress-documentation/wiki/Media-gallery)
 * [Web forms](https://github.com/VCUarts/wordpress-documentation/wiki/Web-forms)
-
+* [Uploading a .PDF or file](https://github.com/VCUarts/wordpress-documentation/wiki/Uploading-a-.PDF-or-File)
 
 **Additional Web Resources**
 * [Design documentation](https://projects.invisionapp.com/dsm/if-dsm/vc-uarts)
