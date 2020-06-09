@@ -31,7 +31,7 @@ Allows an admin to change out VCU and VCUarts logos.
 
 **Footer**
 
-The footer contains a footer logo, school address and contact information for VCUarts
+The footer contains a footer logo, school address and contact information for VCUarts.
 
 **News Options**
 
