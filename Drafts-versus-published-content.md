@@ -8,7 +8,7 @@ This includes the following options:
 * Publish in the future: Content will become publicly available at a specified date and time
 * Public preview: A temporary link to content in draft status than can be accessed by anyone with the link. The link will expire after 48 hours. 
 
-![overview of publishing options](https://github.com/VCUarts/wordpress-documentation/blob/master/images/other/post_status.png)
+![overview of publishing options](https://github.com/VCUarts/wordpress-documentation/blob/master/images/other/page_publishing%20states.png)
 
 More information and a demo about the differences between these states is available in the tutorial video below.
 
