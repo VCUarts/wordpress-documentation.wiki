@@ -8,6 +8,6 @@ This will open the media gallery, where you can view assets uploaded to the webs
 
 ![media gallery inside view](https://github.com/VCUarts/wordpress-documentation/blob/master/images/other/media_gallery_inside.png)
 
-If you are [trying to upload a .PDF to the website,](https://github.com/VCUarts/wordpress-documentation/wiki/Uploading-a-.PDF-or-File) this is how you need to get the file on our server.
+If you are [trying to upload a .PDF to the website,](https://github.com/VCUarts/wordpress-documentation/wiki/Uploading-a-.PDF-or-File) this is the first step to get the file on our server.
 
 Please reach out to the Web Team with specific questions regarding the media gallery.
