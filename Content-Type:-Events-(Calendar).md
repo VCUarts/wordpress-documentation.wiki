@@ -1,6 +1,6 @@
 ## Overview of the calendar
 
-The calendar is the central listing of VCUarts events on the website. Events published on the calendar will appear on both the main calendar and in any feed associated with an events tag.
+The calendar is the central listing of VCUarts events on the website. Events published on the calendar will appear on both the [main calendar](http://arts.vcu.edu/events) and in any feed associated with an events tag.
 
 **Main Calendar**
 ![main calendar](https://raw.githubusercontent.com/VCUarts/wordpress-documentation/master/images/other/calendar_listing.png?token=ABGMWD7COQ5BKPQFLOTBGHC65JJ3E)
