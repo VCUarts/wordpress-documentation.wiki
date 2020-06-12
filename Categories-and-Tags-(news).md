@@ -81,7 +81,6 @@ Some categories have a "sub-category," which is a child category of a broader pa
 * Graduate admissions
 * Inclusion
 * Research and innovation
-* Studio magazine
 * Visiting artists
 
 ### Tags
