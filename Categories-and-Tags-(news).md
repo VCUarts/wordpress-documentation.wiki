@@ -43,9 +43,9 @@ Please be aware that assigning a story to another department’s category will r
 
 **Subcategories**
 
-Some categories have a "sub-category," which is a child category of a broader parent category. For example "Sculpture Alumni" is a subcategory of "Sculpture + Extended Media"
+Some categories have a "sub-category," which is a child category of a broader parent category. For example "Sculpture Alumni" is a subcategory of "Sculpture + Extended Media." These are often used to create topic-specific feeds on Department pages, such as a feed and a page specific to alumni news (and only alumni news). 
 
-Departments / VCUarts Units
+**Departments / VCUarts Units**
 
 * AMPT
 * The Anderson 
@@ -69,7 +69,7 @@ Departments / VCUarts Units
 * Theatre
 * VCUarts Qatar
 
-Other VCUarts Categories
+**Other VCUarts Categories**
 
 * Accolades
 * Admissions
