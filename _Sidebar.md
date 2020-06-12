@@ -4,7 +4,7 @@ Main Navigation
 * [About this Wiki and how to use this guide](https://github.com/VCUarts/wordpress-documentation/wiki/About-this-Wiki-and-how-to-use-this-guide)
 * [Outstanding issues/bugs](https://github.com/VCUarts/wordpress-documentation/wiki/Outstanding-feature-requests,-issues,-bugs)
 * [Website helpdesk form](https://github.com/VCUarts/wordpress-documentation/wiki/Website-feedback-form)
-* [Open website consultation](https://github.com/VCUarts/wordpress-documentation/wiki/Open-Website-Consultation-Sessions)
+* [Schedule a website consultation](https://github.com/VCUarts/wordpress-documentation/wiki/Open-Website-Consultation-Sessions)
 * [VCUarts web editors listserv](https://github.com/VCUarts/wordpress-documentation/wiki/VCUarts-web-editors-LISTSERV)
 * [Editing your faculty or staff profile](https://github.com/VCUarts/wordpress-documentation/wiki/Editing-your-faculty-or-staff-profile)
 * [Website FAQ](https://github.com/VCUarts/wordpress-documentation/wiki/Frequently-asked-questions-(FAQ))
