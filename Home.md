@@ -8,5 +8,7 @@ LISTSERV
 
 Editor onboarding/department migration
 
-"Office Hours"
+**Open Website Consultation**
+
+We are now providing bi-weekly website consultation sessions. [Learn more and schedule a session](https://github.com/VCUarts/wordpress-documentation/wiki/Open-Website-Consultation-Sessions).
 
