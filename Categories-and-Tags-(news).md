@@ -47,7 +47,6 @@ Some categories have a "sub-category," which is a child category of a broader pa
 
 Departments / VCUarts Units
 
-
 * AMPT
 * The Anderson 
 * Art Education
@@ -60,11 +59,13 @@ Departments / VCUarts Units
 * Dance + Choreography
 * Fashion Design + Merchandising
 * Graphic Design
+  * Graphic Design Alumni
 * Interior Design
 * Kinetic Imaging
 * Music Painting + Printmaking
 * Photography + Film
 * Sculpture + Extended Media
+  * Sculpture Alumni
 * Theatre
 * VCUarts Qatar
 
