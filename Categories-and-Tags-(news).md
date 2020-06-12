@@ -74,7 +74,7 @@ Other VCUarts Categories
 * Admissions
 * Alumni
 * Development
-* Faculty
+* Faculty and staff
 * Graduate admissions
 * Inclusion
 * Research and innovation
