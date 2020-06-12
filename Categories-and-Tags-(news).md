@@ -41,9 +41,19 @@ The following categories can be used by any content editors. Units may have addi
 
 Please be aware that assigning a story to another department’s category will result in that story appearing on their department page. You may want to contact their site editor before assigning another unit’s category.
 
+**Subcategories**
+
+Some categories have a "sub-category," which is a child category of a broader parent category. For example "Sculpture Alumni" is a subcategory of "Sculpture + Extended Media"
+
+Departments / VCUarts Units
+
+
+* AMPT
+* The Anderson 
 * Art Education
 * Art Foundation
 * Art History
+* Center for the Creative Economy
 * Cinema
 * Communication Arts
 * Craft/Material Studies
@@ -56,21 +66,21 @@ Please be aware that assigning a story to another department’s category will r
 * Photography + Film
 * Sculpture + Extended Media
 * Theatre
-* Admissions
-* Graduate admissions
+* VCUarts Qatar
+
+Other VCUarts Categories
+
 * Accolades
-* Visiting artists
-* Research and innovation
-* Studio magazine
-* Center for the Creative Economy
-* The Anderson 
+* Admissions
 * Alumni
 * Development
 * Faculty
+* Graduate admissions
 * Inclusion
-* VCUarts Qatar
-* AMPT
- 
+* Research and innovation
+* Studio magazine
+* Visiting artists
+
 ### Tags
 
 Tags can be created by content editors as needed, but keep in mind the following parameters.
