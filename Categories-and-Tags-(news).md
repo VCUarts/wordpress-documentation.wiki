@@ -63,7 +63,8 @@ Some categories have a "sub-category," which is a child category of a broader pa
 * Interior Design
 * Kinetic Imaging
   * Kinetic Imaging Visiting Artists
-* Music Painting + Printmaking
+* Music 
+* Painting + Printmaking
 * Photography + Film
 * Sculpture + Extended Media
   * Sculpture Alumni
