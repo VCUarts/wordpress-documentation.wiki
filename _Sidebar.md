@@ -16,7 +16,7 @@ Main Navigation
 * [Content governance guidelines](https://github.com/VCUarts/wordpress-documentation/wiki/Content-Governance-Guidelines)
 * [Accessibility](https://github.com/VCUarts/wordpress-documentation/wiki/Accessibility)
 * [Image rights](https://github.com/VCUarts/wordpress-documentation/wiki/Image-rights)
-* [Categories and tags](https://github.com/VCUarts/wordpress-documentation/wiki/Categories-and-tags)
+* [Categories and tags](https://github.com/VCUarts/wordpress-documentation/wiki/Categories-and-Tags-(news))
 
 
 **Website access, roles and guidelines**
