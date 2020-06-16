@@ -16,7 +16,7 @@ All VCUarts editors have been added to an email list. This mailing list will be 
 
 **Status of department site migration**
 
-The new website launch in April 2020 was "phase 1" of our rollout process. Phase 2 is the migration of all department and subsite content into our new website. As of June 2020, we are approximately halfway complete with this work and intend to finish by the end of summer 2020. Please contact Chris Jones at cljones3@vcu.edu with any specific questions regarding the import of content from your department. 
+The new website launch in April 2020 was "phase 1" of our rollout process. "Phase 2" is the migration of all department and subsite content into our new website. As of June 2020, we are approximately halfway complete with this work and intend to finish by the end of summer 2020. Please contact Chris Jones at cljones3@vcu.edu with any specific questions regarding the import of content from your department. 
 
 **Access to edit faculty and staff profiles**
 
