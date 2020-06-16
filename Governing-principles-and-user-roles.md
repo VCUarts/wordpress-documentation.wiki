@@ -75,7 +75,7 @@ A directory user can only edit that user’s faculty or staff profile. This role
 
 **Editorial Group**
 
-Editorial groups link a set of pages that need to be accessed by an editor, frequently those associated with a department site. They have been set as content has been imported into the website. Requests for access to pages or to edit group-level permission can be submitted to the Web Team at arts.vcu.edu/newwebsite. 
+Editorial groups link a set of pages that need to be accessed by an editor, frequently those associated with a department site. They have been set as content has been imported into the website. Requests for access to pages or to edit group-level permission can be submitted to the Web Team at [arts.vcu.edu/newwebsite](http://arts.vcu.edu/newwebsite). 
 
 
 
