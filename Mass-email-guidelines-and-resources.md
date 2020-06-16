@@ -6,13 +6,13 @@ The university recommends a mass emailing solution for messages sent to over 100
 
 ### Considerations
 
-Before choosing to start a mass-email campaign or newsletter, it is important to clearly define your goals, audience, plan for managing the campaign and audience lists and confirm that you are familiar with university requirements in addition to applicable State and Federal laws governing mass-emailing.
+Before choosing to start a mass email campaign or newsletter, it is important to clearly define your goals, audience, plan for managing the campaign and audience lists and confirm that you are familiar with university requirements in addition to applicable State and Federal laws governing mass emailing.
 
 **Strategy**
 
-* Why are you sending a mass-email? What is your intended goal?
-* Is mass-email the best way to accomplish this? Why?
-* Do you have the resources and capacity to manage mass-email campaigns?
+* Why are you sending a mass email? What is your intended goal?
+* Is mass email the best way to accomplish this? Why?
+* Do you have the resources and capacity to manage mass email campaigns?
 * Who is the point of contact for this project?
 * What is the frequency in which you intend to send emails?
 
@@ -32,6 +32,8 @@ Before choosing to start a mass-email campaign or newsletter, it is important to
 * [VCU web accessibility standards](https://webstandards.vcu.edu/requirements/accessibility/)
 * [VCUarts content guidelines](https://arts.vcu.edu/inside-vcuarts/faculty-and-staff/)
 
+**Mass emailing resources**
+
 VCU provides a number of resources for mass emailing:
 
 1. [lists.vcu.edu](http://lists.vcu.edu) (LISTSERV)
@@ -44,7 +46,7 @@ Maestro is an email newsletter client, available for licensing from the universi
 
 3. DAR (for emailing alumni)
 
-Emails sent specifically to VCUarts alumni must go through Development and Alumni Relations (DAR). [Please contact DAR for any alumni mass-emailing needs](https://www.support.vcu.edu/). 
+Emails sent specifically to VCUarts alumni must go through Development and Alumni Relations (DAR). [Please contact DAR for any alumni mass emailing needs](https://www.support.vcu.edu/). 
 
 **VCUarts Newsletter**
 
