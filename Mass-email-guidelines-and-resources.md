@@ -38,7 +38,7 @@ VCU provides a number of resources for mass emailing:
 
 1. [lists.vcu.edu](http://lists.vcu.edu) (LISTSERV)
 
-Lists is free to use for anyone at VCU. It can be used for internal and external audiences. You can use the Gmail interface to send email to lists on ListServ. Simple content formatted within Gmail works best for this. 
+Lists is free to use for anyone at VCU. It can be used for internal and external audiences. You can use the Gmail interface to send email to lists on LISTSERV. Simple content formatted within Gmail works best for this. 
 
 2. ListPlex Maestro (mass-email client)
 
