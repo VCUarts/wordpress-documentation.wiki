@@ -69,8 +69,9 @@ There are a few nuances to keep in mind when creating events.
   * Image Size: 1840x998px
   * Image Format: JPEG, PNG, GIF(supports animated gif)
 
-* Optional Fields
-  * Event website
+**Optional Fields**
+
+* Event website
   * This can be a link to an external event listing or destination to purchase tickets.
 * Additional event fields (name, email)
   * These are not displayed publicly but are helpful for VCUarts website editors to know who to contact with questions regarding a submission.
