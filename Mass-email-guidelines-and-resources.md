@@ -1,1 +1,4 @@
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam sed laoreet ex, eu sollicitudin lorem. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Praesent bibendum id magna ut gravida. Sed maximus porta gravida. Donec non sollicitudin augue. 
+We are in the process of gathering documentation on the various options for mass emailing. 
+
+In the meantime, please feel free to reach out to the Communications Office for questions about sending mass emails or newsletters.
+
