@@ -14,7 +14,7 @@ We recommend bookmarking this link in your browser.
 
 ![wordpress default login](https://raw.githubusercontent.com/VCUarts/wordpress-documentation/master/images/other/login_screen.png?token=ABGMWDYQ2FW7OOHVNNBQOPS66I5EM)
 
-**Important**
+**IMPORTANT NOTES**
 
 The VCUarts website is not connected to VCU's Central Authentication Service (CAS), which provides a shared login for web applications such as Gmail, eServices, myVCU, etc. Your login ID is your full email address (username@vcu.edu) and your password is a unique, secure password for the website.
 
