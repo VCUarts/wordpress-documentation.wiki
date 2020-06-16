@@ -1,9 +1,11 @@
 The Web Team often receives questions and requests related to mass emailing (such as sending out newsletters on behalf of a unit at VCUarts). The purpose of this page is to share some guidelines and resources for mass emailing.
 
 **Definition**
+
 The university recommends a mass emailing solution for messages sent to over 100 contacts. More information is available at [collaborate.vcu.edu](https://collaborate.vcu.edu/)
 
 ### Considerations
+
 Before choosing to start a mass-email campaign or newsletter, it is important to clearly define your goals, audience, plan for managing the campaign and audience lists and confirm that you are familiar with university requirements in addition to applicable State and Federal laws governing mass-emailing.
 
 **Strategy**
