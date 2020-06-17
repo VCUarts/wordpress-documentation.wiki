@@ -13,18 +13,22 @@ Submissions to the calendar can be made by both public, non-website editors and 
 ### Calendar Content Governance Guidelines
 
 **Approved events**
+
 Events listed on the calendar must be organized, sponsored or affiliated with VCUarts.
 All events must have a contact person and email listed.
 
 **Editorial criteria**
+
 The calendar’s audience consists of the VCUarts community (students, faculty and staff) and supporters of VCUarts—those that attend performances, lectures and exhibitions.
 
 Events listed on the calendar must be open to the VCUarts community and/or the public.
 
 **Review and approval**
+
 Events on the VCUarts calendar are approved by calendar editors, with access for those editors maintained by the VCUarts Communications Office. Ultimately, the VCUarts Communications Office reserves to right to approve, edit or reject events. Please submit events two weeks in advance to allow time for editors to approve.
 
 **Questions**
+
 For questions about this policy or best practices please contact the VCUarts Communications Office.
 
 **How to submit an event (public, non-website editor)**
