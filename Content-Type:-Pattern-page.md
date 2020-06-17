@@ -263,7 +263,7 @@ The featured image or the top hero image displayed on pages, is not established 
   * CTA Label (This is text for the link that leads to the event type list on the calendar, often “More events”)
 * Notes: this is a feed of events from either a category or an organizer on the main events calendar. Events must be added separately into the calendar to display in this feed. Please see the “[calendar and events](https://github.com/VCUarts/wordpress-documentation/wiki/Content-Type:-Events-(Calendar))” section for more information on how to add events to the calendar. This requires at least three future events to be displayed correctly.
 
-![shorteventlist block](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/shorteventlists_block.png)
+![shorteventlist block](https://raw.githubusercontent.com/VCUarts/wordpress-documentation/master/images/blocks/pattern-page/shorteventslist_block.png?token=ABGMWDZDTU2VBDSD7E5QUMK66NW24)
 
 ***
 
@@ -275,7 +275,7 @@ The featured image or the top hero image displayed on pages, is not established 
   * Heading
   * Category
   * CTA Label (This is text for the link that leads to the news category list on the website, often “Read more”)
-* Notes: this is a feed of the most recent news stories associated with a single category on the website. News stories are added as separate content types. Please see the “[news](https://github.com/VCUarts/wordpress-documentation/wiki/Content-Type:-News)” documentation for more information about how to add news stories to the website. This feed requires at least three future events to be displayed correctly.
+* Notes: this is a feed of the most recent news stories associated with a single category on the website. News stories are added as separate content types. Please see the “[news](https://github.com/VCUarts/wordpress-documentation/wiki/Content-Type:-News)” documentation for more information about how to add news stories to the website. This feed requires at least three news stories to be displayed correctly.
 
 ![shortnewslist block](https://github.com/VCUarts/wordpress-documentation/blob/master/images/blocks/pattern-page/shortnewslist_block.png)
 
