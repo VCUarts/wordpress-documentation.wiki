@@ -12,7 +12,7 @@ We are also pleased to announce the following updates:
 
 **VCUarts website editors LISTSERV**
 
-All VCUarts editors have been added to an email list. This mailing list will be used to share important updates about the website such as new features, bug reports and training opportunities. All website editors must subscribe to this list. 
+All VCUarts editors have been added to a new website editors email list. This mailing list will be used to share important updates about the website such as new features, bug reports and training opportunities. All website editors must subscribe to this list. 
 
 **Status of department site migration**
 
