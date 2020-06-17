@@ -8,7 +8,7 @@ This site is the new home for website documentation. This site is a support port
 
 We encourage new website editors to explore all the material on this site. 
 
-We also are pleased to announce the following updates:
+We are also pleased to announce the following updates:
 
 **VCUarts website editors LISTSERV**
 
