@@ -21,7 +21,7 @@ The homepage is exclusively managed by the Communications Office. Content that a
 * Required on page: Yes
 * Required components: 
   * Main image
-    * Size: 1863x1863px minimum (Best displayed at 1:1 aspect ratio
+    * Size: 1863x1863px minimum (Best displayed at 1:1 aspect ratio)
     * Format: .JPG, .GIF, . PNG
     * [Homepage image templates (.PSD)](https://drive.google.com/open?id=1dH5TUjTozglnYdJWZ-lQXKGzvyQ05eHF)
   * Caption
@@ -40,7 +40,7 @@ The homepage is exclusively managed by the Communications Office. Content that a
       * Limit length to 30 seconds max
       * Keep video filesize low, but quality should be 1080p at minimum
     * Video poster
-      * Size: 1863x1863px minimum (Best displayed at 1:1 aspect ratio
+      * Size: 1863x1863px minimum (Best displayed at 1:1 aspect ratio)
       * Format: .JPG, .GIF, . PNG
       * [Homepage image templates (.PSD)](https://drive.google.com/open?id=1dH5TUjTozglnYdJWZ-lQXKGzvyQ05eHF)
 
