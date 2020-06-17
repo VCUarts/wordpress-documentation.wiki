@@ -6,7 +6,7 @@ The VCUarts website follows a “federal” content governance model, with the C
 
 Other characteristics of this model include:
 
-* A universal content strategy for most pages (prospective student recruitment and institutional reputation management)
+* A universal content strategy for most pages, prioritizing prospective student recruitment and institutional reputation management
 * An established, centralized authority for most content on the website
 * A centralized authority for training, documentation and oversight that delegates responsibility and gives autonomy for content management to other units (Departments)
 * Most content exists on a single website (arts.vcu.edu), with some exceptions for microsites
@@ -19,18 +19,22 @@ Other characteristics of this model include:
 
 The VCUarts Communications Office, acting as the primary authority of the site in partnership with website editors should follow these guiding principles in maintaining our web presence.
 
-* Content should always be created to support the institutional goals of VCU and VCUarts and should prioritize our external audiences.
+* Content should always support the institutional goals of VCU and VCUarts and should prioritize our external audiences.
 * The website and web content must be manageable and accessible by site editors.
-* Content must be sustainable, regularly reviewed and must have an owner.
+* Content must be sustainable, regularly reviewed and have an owner.
 * The website must follow best practices for security, accessibility compliance, and web development standards as determined by VCU, the Commonwealth of Virginia/Federal Government and the marketplace.
 * When possible, decisions about content should be data-driven and we must strive to measure, analyze and improve the work we do online. 
 
 ### Goals of Content Governance
 
 1. Provide the VCUarts editor community with the tools they need to be successful. This includes documentation and training, structure and governance, and in-house expertise on website and web content best practices. 
-2. Maintain a system of content governance with enough structure to be effective, yet is flexible enough to adapt and grow as needed. 
+
+2. Maintain a system of content governance with enough structure to be effective, yet flexible enough to adapt and grow as needed. 
+
 3. Ensure that our website meets the needs of the VCUarts community for student recruitment, advancement, community engagement, faculty and staff recruitment and support for current students. 
-4. Sustain a web presence that stands out as a model of content, best practices, within the university and within the wider marketplace of higher education.
+
+4. Sustain a web presence that stands out as a model of content and best practices, within both the university and the wider marketplace of higher education. 
+
 5. Verify that our work online meets all appropriate standards and laws for privacy, branding, accessibility compliance, copyright and data security.
 
 ### Website Access
