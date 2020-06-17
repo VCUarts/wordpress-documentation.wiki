@@ -37,7 +37,7 @@ Content on these pages is largely informed by the undergraduate viewbook, which 
 * Title 
   * Informal degree name (i.e., "MFA in art Education")
 * Degree Title
-  * Formal degree name as displayed in the bulletin (i.e., "Bachelor of Fine Arts in Arts with a concentration in art education"
+  * Formal degree name as displayed in the bulletin (i.e., "Bachelor of Fine Arts in Arts with a concentration in art education")
 * Parent Department
   * This associates a degree with a parent department on the program finder. This does not make a degree appear on a department homepage or in the menu. Both of these tasks are handled separately and manually.
 * Area of study
