@@ -17,6 +17,7 @@ We built a new website for VCUarts for three specific reasons.
 Yes, the new website is still on WordPress.
 
 **The editor looks much different from what I’m used to. Why?**
+
 This is because the latest version of WordPress uses a new editor system called “Gutenberg.” Gutenberg is different than the classic editor because it organizes all web content into block elements. These blocks can be arranged dynamically by page editors to build custom pages and layouts. WordPress has a great demo of Gutenberg that we would encourage you to explore:
 
 [https://wordpress.org/gutenberg/](https://wordpress.org/gutenberg/)
@@ -33,7 +34,7 @@ The information architecture and menu structure on the new website is different 
 
 **I am a content editor for existing pages on the website. Will I still be able to access them?**
 
-Yes, while the website is different, roles for managing pages will be unchanged. You may need to contact us to request user access.
+Yes, while the website is different, roles for managing pages will be unchanged. You must contact the Web Team to request user access.
 
 **Why can’t I edit a “degree” page, as found on the program finder (https://arts.vcu.edu/academics/)?**
 
@@ -57,7 +58,7 @@ Yes, your VCU email, Google Drive, BlackBoard etc. all use the Central Authentic
 
 **How do I edit my faculty or staff profile?**
 
-Instructions will be provided in this space soon. For now, please submit any updates to the web team using our intake form at: [https://arts.vcu.edu/newwebsite](https://arts.vcu.edu/newwebsite)
+Please visit our [faculty and staff profile guide for instructions](https://github.com/VCUarts/wordpress-documentation/wiki/Editing-your-faculty-or-staff-profile).
 
 **I don’t have a headshot or I don’t like the photo I have?**
 
@@ -81,6 +82,10 @@ This is a feature that we are currently exploring but at the moment this is not 
 **Can you change the styles of the site, such as colors, spacing between elements, the way blocks are laid out on a grid, etc.?**
 
 Generally speaking no. Making any of these changes is a significant undertaking because we must test between different screen resolutions and their interactions with other elements on the site. Seemingly small aspects of the website often have a lot of code running behind the scenes in order to make things work. We also have set up a design system with this new site and we must be careful not to break our standards as any change we make will globally effect every page on the site and every stakeholder who has their content hosted. 
+
+**Can I put a "pop-up" alert on a page on the website?**
+
+No, the website does not support pop-ups.
 
 **On “events” pages, how is the text on the call-to-action button determined?**
 
@@ -126,7 +131,7 @@ The directory has been archived. Keeping this list of profiles up-to-date was in
 
 **What is the difference between a “website” and a “webpage”?**
 
-A webpage is an independent part of a website that contains the links to other web pages on the website. On the other hand, a website is a collection of relevant web pages that is addressed to a Uniform Resource Locator.
+A webpage is an independent part of a website that contains the links to other web pages on the website. On the other hand, a website is a collection of relevant web pages that is addressed to a Uniform Resource Locator (URL).
 
 **We had other microsites such as “RVA All Day” or “In their words,” what happened to those?**
 
