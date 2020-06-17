@@ -2,7 +2,7 @@ The department content type is very similar to the “pattern page” content ty
 
 Despite the similarities in available blocks and look and feel, the department content type has some significant differences from a pattern page. Departments are published on our program finder and associated with degree content types. For example, the Department of Fashion Design and Merchandising ([https://arts.vcu.edu/academics/departments/fashion/](https://arts.vcu.edu/academics/departments/fashion/)) is associated with the Fashion Design BFA degree page ([https://arts.vcu.edu/academics/departments/fashion/fashion-design-bfa/](https://arts.vcu.edu/academics/departments/fashion/fashion-design-bfa/)) and both are listed on the [program finder together](https://arts.vcu.edu/academics/?program-lvl=all&area-of-study=all).
 
-![Screenshot of program finder](https://raw.githubusercontent.com/VCUarts/wordpress-documentation/master/images/other/program_finder.png?token=ABGMWD4KO7HENQHFSLTYR6K65EYDA)
+![Screenshot of program finder](https://raw.githubusercontent.com/VCUarts/wordpress-documentation/master/images/other/program_finder.png?token=ABGMWD3OZIVVPJG7YLGHX6S66NXGG)
 
 In addition, the department content type is used to organize faculty and staff listings in our directory. [https://arts.vcu.edu/community/vcuarts-faculty-and-staff/directory/](https://arts.vcu.edu/community/vcuarts-faculty-and-staff/directory/)
 
