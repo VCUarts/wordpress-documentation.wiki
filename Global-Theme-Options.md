@@ -4,7 +4,7 @@ You can access this at: [https://arts.vcu.edu/cms/wp-admin/admin.php?page=acf-op
 
 Or by clicking the “Theme options” ribbon in the back end of WordPress.
 
-![theme options](https://raw.githubusercontent.com/VCUarts/wordpress-documentation/master/images/other/theme_options.png?token=ABGMWD3AWRVJ3QWCS45FC7S65EM7S)
+![theme options](https://raw.githubusercontent.com/VCUarts/wordpress-documentation/master/images/other/theme_options.png?token=ABGMWD6GXD5KRAMB6PV3JXS66NV7E)
 
 [Watch a short video tutorial on global theme options](https://www.youtube.com/watch?v=a0JE3SjHDS0&feature=youtu.be)
 
@@ -37,13 +37,13 @@ The footer contains a footer logo, school address and contact information for VC
 
 Featured news stories are selected in this section.
 
-![featured news](https://raw.githubusercontent.com/VCUarts/wordpress-documentation/master/images/other/featured_news.png?token=ABGMWD3DX5Z2LHUW44XW2FC65ENFQ)
+![featured news](https://raw.githubusercontent.com/VCUarts/wordpress-documentation/master/images/other/featured_news.png?token=ABGMWD4ZP7WN2WCKX2OMHO266NWDM)
 
 **Events Options**
 
 Featured events are selected in this section. 
 
-![featured events](https://raw.githubusercontent.com/VCUarts/wordpress-documentation/master/images/other/featured_events.png?token=ABGMWD7YJJDS2VIGFUZ72LK65ENH4)
+![featured events](https://raw.githubusercontent.com/VCUarts/wordpress-documentation/master/images/other/featured_events.png?token=ABGMWD2E4JHMBL7N3LB7HWC66NWEG)
 
 **Degrees Options**
 
