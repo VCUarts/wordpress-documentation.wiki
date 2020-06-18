@@ -61,7 +61,7 @@ The Department Editor can edit the following types of content, with some caveats
 * Pages (must be tagged to a specific department editorial group)
 * Department (must be tagged to a specific department editorial group)
 * Directory (must be tagged to a specific department editorial group)
-* News
+* News (restricted to department category)
 * Events
 * Media gallery
 
