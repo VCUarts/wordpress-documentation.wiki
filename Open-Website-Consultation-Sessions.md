@@ -1,4 +1,4 @@
-If you have questions about the website, would like some hands-on training, review content or discuss feedback, we have regular open consultation sessions.
+If you have questions about the website, would like to schedule hands-on training, review content or discuss feedback, we have regular open consultation sessions.
 
 These are held every other Wednesday from 10:00 a.m. - 12:00 p.m.
 
