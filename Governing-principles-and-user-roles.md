@@ -39,7 +39,7 @@ The VCUarts Communications Office, acting as the primary authority of the site i
 
 ### Website Access
 
-Editorial access to the website is maintained by the Communications Office. All website editors are given a user role and set to an editorial group. User roles dictate the types of content that editors have access to on the website while editorial groups provide access to a specific set of pages and profiles (usually department-specific pages and faculty/staff profiles associated with that department).  
+Editorial access to the website is maintained by the Communications Office. All website editors are given a user role and set to an editorial group. User roles dictate the types of content that editors have access to on the website. Editorial groups provide access to a specific set of pages and profiles (usually department-specific pages and faculty/staff profiles associated with that department).  
 Access to the site can be requested using the website helpdesk form: [arts.vcu.edu/newwebsite](http://arts.vcu.edu/newwebsite)
 
 All new website editors must first complete the VCU-mandated accessibility training and will be added to the VCUarts web editors LISTSERV. Instructions will be sent once an access request is made using the helpdesk form. 
@@ -48,11 +48,11 @@ All new website editors must first complete the VCU-mandated accessibility train
 
 _Administrator_
 
-The site administrator has full access to all available aspects of the website. This is restricted primarily to the Web Team within the Communications Office. 
+The site administrator has full access to all available aspects of the website. This is restricted to the web team within the Communications Office. 
 
 _Editor_
 
-Editors are able to edit all content and some global theme options. This role is generally held by Communications Office team members. 
+Editors are able to edit all content and some global theme options. This role is held by Communications Office team members. 
 
 _Department Editor_
 
@@ -75,11 +75,11 @@ Directory editors can edit any profile in the faculty and staff directory, but c
 
 _Directory User_
 
-A directory user can only edit that user’s faculty or staff profile. This role is reserved for a faculty/staff member who wishes to edit their own profile but does not need access to anything else on the website. 
+A directory user can only edit that user’s faculty or staff profile. This role is reserved for a faculty/staff member who wishes to edit their own profile but does not need access to edit anything else on the website. 
 
 **Editorial Group**
 
-Editorial groups link a set of pages that need to be accessed by an editor, frequently those associated with a department site. They have been set as content has been imported into the website. Requests for access to pages or to edit group-level permission can be submitted to the Web Team at [arts.vcu.edu/newwebsite](http://arts.vcu.edu/newwebsite). 
+Editorial groups link a set of pages that need to be accessed by an editor, frequently those associated with a department site. They have been set as content has been imported into the website. Requests for access to pages or to edit group-level permission can be submitted to the web team at [arts.vcu.edu/newwebsite](http://arts.vcu.edu/newwebsite). 
 
 
 
