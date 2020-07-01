@@ -67,6 +67,7 @@ Some categories have a "sub-category," which is a child category of a broader pa
 * Music 
 * Painting + Printmaking
 * Photography + Film
+  * Photography + Film Visiting Artists
 * Sculpture + Extended Media
   * Sculpture Alumni
 * Theatre
