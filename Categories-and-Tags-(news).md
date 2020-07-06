@@ -52,7 +52,6 @@ Some categories have a "sub-category," which is a child category of a broader pa
 * Art Education
 * Art Foundation
 * Art History
-  * Art History Alumni
 * Center for the Creative Economy
 * Cinema
 * Communication Arts
