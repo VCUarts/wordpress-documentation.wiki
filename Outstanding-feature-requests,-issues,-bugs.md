@@ -1,13 +1,21 @@
 This page lists bugs and issues that the web team is troubleshooting in addition to requests for new features. When we make updates to the site, they will be reflected in the lists below. Additionally, communication will be sent out to VCUarts website editors on the web editors LISTSERV.
 
-Last updated: 6/26/20
+Last updated: 7/9/20
 
 ***
+**Recently Resolved**
+* Single category on global /news page
+* CTA button alignment issues
+* Various updates to the dev environment
+* Establishing user permissions
+* Various security updates
 
 **Outstanding Bugs/Issues**
 * Small Twitter icon appears in the middle of news stories
 * Extending public post preview beyond 48 hours
 * Preview function not working properly on "directory" content type
+* Page content being hidden when global alert is deactivated
+* Issue with display of event calendar filter toggle
 
 **Feature Requests**
 * Include Vimeo as option in "media gallery" block
@@ -16,4 +24,6 @@ Last updated: 6/26/20
 * Fixing formatting of password reset emails
 * Removing unused (unstyled) blocks from Gutenberg editor
 * Integration with new university-wide search appliance
+* Adjusting vertical column spacing to allow for more than 3 per block
+* Adding a permanent COVID-19 bar on the site
 
