@@ -56,6 +56,7 @@ Some categories have a "sub-category," which is a child category of a broader pa
 * Cinema
 * Communication Arts
 * Craft/Material Studies
+  * Craft/Material Studies Visiting Artists
 * Dance + Choreography
 * Fashion Design + Merchandising
 * Graphic Design
