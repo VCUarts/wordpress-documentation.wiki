@@ -81,7 +81,7 @@ This is a feature that we are currently exploring but at the moment this is not 
 
 **Can you change the styles of the site, such as colors, spacing between elements, the way blocks are laid out on a grid, etc.?**
 
-Generally speaking no. Making any of these changes is a significant undertaking because we must test between different screen resolutions and their interactions with other elements on the site. Seemingly small aspects of the website often have a lot of code running behind the scenes in order to make things work. We also have set up a design system with this new site and we must be careful not to break our standards as any change we make will globally effect every page on the site and every stakeholder who has their content hosted. 
+Generally speaking no. Making any of these changes is a significant undertaking because we must test between different screen resolutions and their interactions with other elements on the site. Seemingly small aspects of the website often have a lot of code running behind the scenes in order to make things work. We also have set up a design system with this new site and we must be careful not to break our standards as any change we make will globally affect every page on the site and every stakeholder who has their content hosted. 
 
 **Can I put a "pop-up" alert on a page on the website?**
 
