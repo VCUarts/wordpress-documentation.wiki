@@ -65,6 +65,7 @@ Some categories have a "sub-category," which is a child category of a broader pa
 * Kinetic Imaging
   * Kinetic Imaging Visiting Artists
 * Music 
+  * Music Alumni
 * Painting + Printmaking
 * Photography + Film
   * Photography + Film Visiting Artists
