@@ -4,7 +4,7 @@ VCUarts has implemented a digital asset management system, giving users the abil
 
 [https://assets.art.vcu.edu/ResourceSpace/](https://assets.art.vcu.edu/ResourceSpace/)
 
-Log in with your VCU eID and password. You must be connected to the VCU network or logged in to VPN to access the DAM. There are instructions about how to access the VPN on our [website archive guide](https://github.com/VCUarts/wordpress-documentation/wiki/Accessing-archived-website-materials-(Pre-2020)). 
+Log in with your VCU eID and password. You must be connected to the VCU network or logged in to VPN to access the DAM. There are instructions on how to access the VPN on our [website archive guide](https://github.com/VCUarts/wordpress-documentation/wiki/Accessing-archived-website-materials-(Pre-2020)). 
 
 To request access to the DAM, contact Chris Jones at [cljones3@vcu.edu](mailto:cljones3@vcu.edu).
 
