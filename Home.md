@@ -1,5 +1,11 @@
 ## News and Recent Updates
 
+### NEWS 8/26/2020
+
+ResourceSpace, our new Digital Asset Management System (DAM) is now available for VCUarts faculty and staff. More information about the DAM is available at: [https://github.com/VCUarts/wordpress-documentation/wiki/Digital-Asset-Management-System](https://github.com/VCUarts/wordpress-documentation/wiki/Digital-Asset-Management-System)
+
+We have also completed a number of bug and feature requests this summer. Please view our outstanding issues/bugs page for more information about recent updates to the website.
+
 ### NEWS 6/17/20
 
 Welcome to the new website documentation Wiki!
