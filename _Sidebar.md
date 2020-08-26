@@ -41,6 +41,7 @@ Main Navigation
 * [Uploading a .PDF or file](https://github.com/VCUarts/wordpress-documentation/wiki/Uploading-a-.PDF-or-File)
 
 **Additional Web Resources**
+* [Digital Asset Management System](https://github.com/VCUarts/wordpress-documentation/wiki/Digital-Asset-Management-System)
 * [Design documentation](https://projects.invisionapp.com/dsm/if-dsm/vc-uarts)
 * [Branding guidelines](https://arts.vcu.edu/inside-vcuarts/faculty-and-staff/vcuarts-brand/)
 * [Editorial style guide](https://arts.vcu.edu/inside-vcuarts/faculty-and-staff/editorial-style-guide/)
