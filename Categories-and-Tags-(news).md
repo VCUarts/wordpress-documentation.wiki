@@ -81,6 +81,7 @@ Some categories have a "sub-category," which is a child category of a broader pa
 * Alumni
 * Development
 * Faculty and staff
+* From the Dean
 * Graduate admissions
 * Inclusion
 * Research and innovation
