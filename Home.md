@@ -1,5 +1,11 @@
 ## News and Recent Updates
 
+### NEWS 10/7/2020
+
+Earlier this fall, all VCUarts Department and other subsites have been migrated into the main arts.vcu.edu website.
+
+Please visit [our guide to accessing archived website materials.](https://github.com/VCUarts/wordpress-documentation/wiki/Accessing-archived-website-materials-(Pre-2020)) if you are looking for content from the previous website(s). 
+
 ### NEWS 8/26/2020
 
 ResourceSpace, our new Digital Asset Management System (DAM) is now available for VCUarts faculty and staff. More information about the DAM is available at: [https://github.com/VCUarts/wordpress-documentation/wiki/Digital-Asset-Management-System](https://github.com/VCUarts/wordpress-documentation/wiki/Digital-Asset-Management-System)
