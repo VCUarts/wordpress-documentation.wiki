@@ -89,7 +89,7 @@ No, the website does not support pop-ups.
 
 **On “events” pages, how is the text on the call-to-action button determined?**
 
-Text on the call-to-action button is determined by having a price or not. So if the event is free and has no price (screenshot below with field highlighted), the button will display "More information." If there is a cost, then the button will display "Tickets." These are hard-coded into the site. The events content type does not support custom language on this button. 
+Text on the call-to-action button is determined by having a price or not. So if the event is free and has no price, the button will display "More information." If there is a cost, then the button will display "Tickets." These are hard-coded into the site. The events content type does not support custom language on this button. 
 
 **Can we change the order of what appears in site search?**
 
@@ -112,18 +112,6 @@ No, it has been archived and will be temporarily available at [dev.arts.vcu.edu]
 **I need to recover content from the old site. What do I do?**
 
 You can access the old website at [dev.arts.vcu.edu](http://dev.arts.vcu.edu). Alternatively you may submit a ticket and the web team will work to assist you: [https://arts.vcu.edu/newwebsite](https://arts.vcu.edu/newwebsite)
-
-**I see some departments are on the website but not mine. Why not?**
-
-Given the scale of our network of websites, it would have been virtually impossible to migrate all department content before launching the site. We have migrated some departments and will be working quickly to bring in the other department websites as soon as we can.
-
-**Do all department sites need to come to the new website?**
-
-Yes, all of them are noncompliant with VCU accessibility standards.
-
-**When will my department site be imported into the new website?**
-
-The short answer is, soon. Our hope is to complete this process by the end of Summer 2020. We will be contacting individual departments as we move forward so Department Chairs should expect to hear from the web team when we are ready to migrate your department.
 
 **What happened to the alumni directory (Where are they now?)**
 
