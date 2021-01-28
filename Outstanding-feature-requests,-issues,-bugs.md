@@ -1,18 +1,20 @@
 This page lists bugs and issues that the web team is troubleshooting in addition to requests for new features. When we make updates to the site, they will be reflected in the lists below. Additionally, communication will be sent out to VCUarts website editors on the web editors LISTSERV.
 
-Last updated: 10/7/20
+Page updated: 1/28/21
 
 ***
 **Recently Resolved**
-* Upgraded to WordPress 5.5
-* Vimeo can be embedding within media gallery block
-* Directory posts, media gallery not showing up when description field left empty (RESOLVED)
-* Resolved bug with calendar category filter
+* Upgraded to WordPress 5.6
+* Updated COVID-19 info bar
+* Display of department on faculty and staff profile view
+* Resolved issue with event categories not being displayed on event submission form
+* Resolved issues with organizers on event calendar
 
 **Outstanding Bugs/Issues**
 * Extending public post preview beyond 48 hours
 * Preview function not working properly on "directory" content type
-* Additional refinement to faculty and staff directory
+* Working on enhancements to secondary navigation menu
+* "share" button appearing on news/events without social media links
 
 **Feature Requests**
 * Include Vimeo as option in "media gallery" block
@@ -22,6 +24,11 @@ Last updated: 10/7/20
 * Removing unused (unstyled) blocks from Gutenberg editor
 * Integration with new university-wide search appliance
 * Integration with CAS/SSO
+* adding additional colors for H1,H2, etc.
+* Style fixes to caption box on gallery block
+* Style fixes to publications page
+* Setting timed updates to pages to publish in the future
+
 
 
 
