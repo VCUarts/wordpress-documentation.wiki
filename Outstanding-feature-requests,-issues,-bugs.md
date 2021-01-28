@@ -24,7 +24,7 @@ Page updated: 1/28/21
 * Removing unused (unstyled) blocks from Gutenberg editor
 * Integration with new university-wide search appliance
 * Integration with CAS/SSO
-* adding additional colors for H1,H2, etc.
+* Adding additional colors for H1,H2, etc.
 * Style fixes to caption box on gallery block
 * Style fixes to publications page
 * Setting timed updates to pages to publish in the future
