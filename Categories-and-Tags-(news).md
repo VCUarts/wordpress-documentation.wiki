@@ -34,6 +34,7 @@ on stories that originate from the communications office:
 * VCUarts in the news
 * Dean’s list
 * #myVCUarts
+* Dr. Murry N. DePillars (used for 2021 building dedication news)
 
 **VCUarts-wide Categories**
 
