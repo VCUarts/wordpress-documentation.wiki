@@ -31,4 +31,4 @@ There are two options to search for images in the DAM: a keyword search, or brow
 
 **Support**
 
-If you need further assistance with the DAM or finding images, please contact Steven Casanova at [casanovasj@vcu.edu](mailto:casanovasj@vcu.edu). 
+If you need further assistance with the DAM or finding images, please contact the VCUarts Communications Office. 
