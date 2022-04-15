@@ -70,7 +70,7 @@ There are a few nuances to keep in mind when creating events.
 * Event Category
   * This is used to simultaneously categorize an event on the calendar and to feed similarly categorized events into the “short event list” block throughout the website. 
 * Featured image
-  * Image Size: 1840x998px
+  * Image Size: 1183×573px
   * Image Format: JPEG, PNG, GIF(supports animated gif)
 
 **Optional Fields**
