@@ -41,9 +41,4 @@ Department editors now have access to publish news and events. View more informa
 * [Publishing news stories](https://github.com/VCUarts/wordpress-documentation/wiki/Content-Type:-News)
 * [Publishing events](https://github.com/VCUarts/wordpress-documentation/wiki/Content-Type:-Events-(Calendar))
 
-**Open Website Consultation**
-
-Finally, we will now be providing bi-weekly website consultation sessions for website editors. These will be held every other Wednesday during the window of 10:00 a.m. - 12:00 p.m. [Please schedule a timeslot in advance](https://github.com/VCUarts/wordpress-documentation/wiki/Open-Website-Consultation-Sessions).
-
-Feel free to email Chris Jones at cljones3@vcu.edu with any questions regarding the website or submit a ticket using our [helpdesk form](http://arts.vcu.edu/newwebsite/). 
 
